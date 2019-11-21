@@ -1,0 +1,11 @@
+<!doctype html> *** Define a página como html 5
+
+
+*** Estrutura básica 
+
+<html>
+     <head><title>Meu Site</title></head>
+     <body>
+        <p>Meu Primeiro Site
+     </body>
+</html>
